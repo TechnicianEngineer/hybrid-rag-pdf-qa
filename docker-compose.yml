@@ -1,0 +1,41 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.0
+    container_name: hybrid-rag-qdrant
+    ports:
+      - "127.0.0.1:6333:6333"          # dashboard: http://localhost:6333/dashboard
+    volumes:
+      - qdrant_storage:/qdrant/storage  # survives restarts and rebuilds
+    restart: unless-stopped
+    healthcheck:
+      # The Qdrant image has no curl, so test the port with bash itself
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+
+  app:
+    build: .
+    container_name: hybrid-rag-app
+    depends_on:
+      qdrant:
+        condition: service_healthy      # start the app only when Qdrant is ready
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-} # supplied by the current PowerShell session at runtime
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      QDRANT_URL: http://qdrant:6333    # service name, not localhost
+    ports:
+      - "127.0.0.1:8501:8501"           # app: http://localhost:8501
+    volumes:
+      - ./evaluation:/app/evaluation    # sample PDF in, evaluation results out
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  qdrant_storage:

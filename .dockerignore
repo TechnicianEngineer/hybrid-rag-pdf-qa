@@ -1,0 +1,12 @@
+.env
+.env.*
+.git
+.vscode
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+evaluation/results
+*.log
+README.md

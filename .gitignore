@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local data, logs and models
+*.log
+qdrant_storage/
+models_cache/
+uploads/
+
+# Private documents (the generated sample PDF is allowed)
+*.pdf
+!evaluation/sample_handbook.pdf
+
+# Generated evaluation output (remove this line to publish your results)
+evaluation/results/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

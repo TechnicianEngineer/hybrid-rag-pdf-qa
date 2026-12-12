@@ -1,0 +1,22 @@
+[
+  {"id": "Q01", "type": "exact", "question": "What does error code E-217 mean?", "expected_answer": "The battery temperature is too high.", "expected_keywords": [["temperature"], ["high", "overheat", "hot"]], "source_pages": [8]},
+  {"id": "Q02", "type": "exact", "question": "What is the maximum payload of the Atlas MR-500?", "expected_answer": "500 kilograms", "expected_keywords": [["500"]], "source_pages": [7]},
+  {"id": "Q03", "type": "exact", "question": "Which docking station is used by the Atlas MR-200?", "expected_answer": "DK-20", "expected_keywords": [["DK-20"]], "source_pages": [6]},
+  {"id": "Q04", "type": "exact", "question": "Which form is used to submit leave requests?", "expected_answer": "HR-LV-07", "expected_keywords": [["HR-LV-07"]], "source_pages": [3]},
+  {"id": "Q05", "type": "exact", "question": "What is the number of the Ethics Line?", "expected_answer": "1800 200 7788", "expected_keywords": [["1800 200 7788", "18002007788", "1800-200-7788"]], "source_pages": [12]},
+  {"id": "Q06", "type": "exact", "question": "What is the protection rating of the MR-200?", "expected_answer": "IP42", "expected_keywords": [["IP42"]], "source_pages": [6]},
+  {"id": "Q07", "type": "exact", "question": "Who is the safety officer?", "expected_answer": "Farah Sheikh", "expected_keywords": [["Farah Sheikh"]], "source_pages": [10]},
+  {"id": "Q08", "type": "exact", "question": "At which extension should a lost device be reported?", "expected_answer": "Extension 4410", "expected_keywords": [["4410"]], "source_pages": [5]},
+  {"id": "Q09", "type": "reworded", "question": "How many days a week can staff do their job from their house?", "expected_answer": "Up to two days", "expected_keywords": [["two", "2"]], "source_pages": [2]},
+  {"id": "Q10", "type": "reworded", "question": "Who started the firm and in which year?", "expected_answer": "Anika Rao and Daniel Okafor in 2017", "expected_keywords": [["Anika"], ["Okafor", "Daniel"], ["2017"]], "source_pages": [1]},
+  {"id": "Q11", "type": "reworded", "question": "How much money can a person spend on training courses each year?", "expected_answer": "25000 rupees", "expected_keywords": [["25000", "25,000"]], "source_pages": [11]},
+  {"id": "Q12", "type": "reworded", "question": "The little robot says it no longer knows where it is. What should I do?", "expected_answer": "Push it to a marked home point and select Relocalise.", "expected_keywords": [["home point"], ["relocali"]], "source_pages": [8]},
+  {"id": "Q13", "type": "reworded", "question": "How long is the guarantee on the power pack?", "expected_answer": "12 months or 1500 charge cycles, whichever comes first", "expected_keywords": [["12 month", "twelve month", "one year", "1 year"], ["1500", "1,500"]], "source_pages": [9]},
+  {"id": "Q14", "type": "reworded", "question": "Where should people assemble if there is a blaze in the building?", "expected_answer": "At the assembly point in the north car park", "expected_keywords": [["north"], ["car park", "parking"]], "source_pages": [10]},
+  {"id": "Q15", "type": "reworded", "question": "How much time off does a new mother or father who is the main carer get?", "expected_answer": "26 weeks", "expected_keywords": [["26"]], "source_pages": [3]},
+  {"id": "Q16", "type": "unanswerable", "question": "What is the retail price of the Atlas MR-200?", "expected_answer": "Not found in this PDF.", "expected_keywords": [], "source_pages": []},
+  {"id": "Q17", "type": "unanswerable", "question": "Who is the Chief Financial Officer of Meridian Robotics?", "expected_answer": "Not found in this PDF.", "expected_keywords": [], "source_pages": []},
+  {"id": "Q18", "type": "unanswerable", "question": "What does error code E-999 mean?", "expected_answer": "Not found in this PDF.", "expected_keywords": [], "source_pages": []},
+  {"id": "Q19", "type": "unanswerable", "question": "How many days of bereavement leave are given?", "expected_answer": "Not found in this PDF.", "expected_keywords": [], "source_pages": []},
+  {"id": "Q20", "type": "unanswerable", "question": "Does the company offer health insurance to employees' parents?", "expected_answer": "Not found in this PDF.", "expected_keywords": [], "source_pages": []}
+]
